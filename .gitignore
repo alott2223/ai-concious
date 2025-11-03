@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files and large data
+*.pth
+*.pkl
+*.h5
+*.ckpt
+*.pt
+*.bin
+
+# Consciousness state files
+consciousness_final_state_*.json
+consciousness_state.json
+*.json.backup
+
+# Large data files
+*.bz2
+*.xml
+*.txt.bz2
+
+# Logs
+*.log
+*.log.*
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+

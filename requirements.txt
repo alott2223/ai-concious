@@ -1,0 +1,50 @@
+# Core dependencies
+aiohttp==3.9.1
+aiohttp-cors==0.7.0
+asyncio==3.4.3
+numpy==1.24.3
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# Local language model (GPT-2 small)
+transformers==4.41.2
+
+# Database
+psycopg2-binary==2.9.7
+SQLAlchemy==2.0.23
+alembic==1.12.1
+redis==5.0.1
+
+# Security & Authentication
+PyJWT==2.8.0
+bcrypt==4.1.2
+cryptography==41.0.7
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+structlog==23.2.0
+
+# Production server
+gunicorn==21.2.0
+uvloop==0.19.0
+
+# Kubernetes client
+kubernetes==28.1.0
+
+# Development tools (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# GPU support (CUDA)
+cupy-cuda12x==12.3.0
+
+# Additional utilities
+pydantic==2.5.0
+click==8.1.7
+python-dotenv==1.0.0
+requests==2.31.0
